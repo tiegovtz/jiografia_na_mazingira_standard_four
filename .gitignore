@@ -1,2 +1,21 @@
+# Local inputs and development output do not belong in the published website.
 __pycache__/
-*.pyc
+*.py[cod]
+node_modules/
+.venv/
+.cache/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.tmp.mp3
+*.part
+*.bak
+Thumbs.db
+.DS_Store
+*.pdf
+/tmp/
+/temp/
+/work/
+/source/

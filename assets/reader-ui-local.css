@@ -1,0 +1,25 @@
+/* Keep the reference toolbar intact; accommodate its audio bar on small phones. */
+@media (max-width: 767.98px) {
+  /* Above the sign-language player (59), below modal drawer overlays (60). */
+  #interface-container > div:has(> [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"]) {
+    z-index: 59;
+  }
+}
+
+@media (max-width: 383.98px) {
+  #interface-container > div:has(> [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"]) {
+    width: calc(100% - 1rem);
+    max-width: calc(100% - 1rem);
+    border-radius: 1rem;
+  }
+
+  #interface-container [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"] {
+    width: 100%;
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+
+  #interface-container [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"] > button {
+    flex: 0 0 auto;
+  }
+}
